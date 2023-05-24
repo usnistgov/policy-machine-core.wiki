@@ -1,6 +1,6 @@
 WIP
 
-Basics of NAGC policies
+Basics of NGAC policies
 
 ## Policy Interface
 - Graph
@@ -9,3 +9,7 @@ Basics of NAGC policies
 - UserDefinedPML
 - PolicySerializer
 - PolicyDeserializer
+
+## Policy Events
+
+## Serialization
