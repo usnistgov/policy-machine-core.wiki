@@ -1,9 +1,9 @@
 # Policy Implementations
-## In memory
-## MySQL
+### In memory
+### MySQL
 # PM_ADMIN Policy Class
 # Serialization
-## PML
-## JSON
+### PML
+### JSON
 # Administrative Events
 # Policy Machine Language (PML)
