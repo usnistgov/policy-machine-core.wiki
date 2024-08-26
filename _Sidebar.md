@@ -1,21 +1,21 @@
-# Introduction
-## Purpose
-## Basic Usage
+## Introduction
+### Purpose
+### Basic Usage
 
-# Policy Administration Point (PAP)
-## PM_ADMIN policy
-## Graph
-## Prohibitions
-## Obligations
-## Operations
-## Routines
+## Policy Administration Point (PAP)
+### PM_ADMIN policy
+### Graph
+### Prohibitions
+### Obligations
+### Operations
+### Routines
 
-# Policy Decision Point (PDP)
+## Policy Decision Point (PDP)
 
-# Event Processing Point (EPP)
+## Event Processing Point (EPP)
 
-# Serialization
-## JSON
+## Serialization
+### JSON
 ## PML
 ## Custom serialization
 
