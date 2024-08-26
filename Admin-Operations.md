@@ -1,5 +1,11 @@
+Operations modify the policy state. For example, creating nodes or assignments. Each operation has a set of operands and a subset of those operands are `node operands`. Node operands
+denote which operands of an operation are intended to be nodes in the graph. The operands are the only ones accessible to obligation event patterns.
+Operations also have various methods of determining if a user can perform them in a PDP. Each operation implements a `canExecute` method which throws an `UnauthorizedException` if 
+the given user does not have privileges to execute the operation. 
+
 ## Default Admin Operations
-### Graph Operations
+
+#### Graph Operations
 
 | Name                    | Operands                    | Node Operands           | Class                   |
 | ----------------------- | --------------------------- | ----------------------- | ----------------------- |
@@ -21,3 +27,35 @@
 
 
 ## Custom Admin Operations
+Custom admin operations can be added to the policy using the `OperationsModification` interface or with PML.
+
+```java
+// create an oepration called "test" with a single operand that is also a node operand 
+Operation<?> testOp = new Operation<>("test", List.of("a"), Lsit.of("a")) {  
+    @Override  
+    public void canExecute(PAP pap, UserContext userCtx, Map<String, Object> operands) throws PMException {  
+	    // need the "assign" access right on the operand "a"
+		PrivilegeChecker.check(pap, userCtx, (String) operands.get("a"), ASSIGN);
+    }  
+  
+    @Override  
+    public Object execute(PAP pap, Map<String, Object> operands) throws PMException {  
+        // create two objects in the operand "a"
+        String a = (String)operands.get("a");
+        pap.modify().graph().createObject("o1", List.of(a));
+        pap.modify().graph().createObject("o2", List.of(a));
+    }  
+};
+pap.modify().operations().createAdminOperation(testOp);
+
+String pml = """
+operation test(nodeop string a) {
+	check "assign" on a
+} {
+	create o "o1" in [a]
+	create o "o2" in [a]
+}
+""";
+pap.executePML(new UserContext("u1"), pml);
+
+```
