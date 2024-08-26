@@ -24,7 +24,35 @@ the given user does not have privileges to execute the operation.
 | delete_user             | name<br>type<br>decsendants | name<br>descendants     | DeleteUserOp            |
 | dissociate              | ua<br>target                | ua<br>target            | DissociateOp            |
 | set_node_properties     | name<br>properties          | name                    | SetNodePrtopertiesOp    |
+#### Prohibition Operations
 
+| Name               | Operands                                               | Node Operands | Class               |
+| ------------------ | ------------------------------------------------------ | ------------- | ------------------- |
+| create_prohibition | name<br>subject<br>arset<br>intersection<br>containers |               | CreateProhibitionOp |
+| delete_prohibition | name<br>subject<br>arset<br>intersection<br>containers |               | DeleteProhibitionOp |
+
+#### Obligation Operations
+
+| Name              | Operands                | Node Operands | Class              |
+| ----------------- | ----------------------- | ------------- | ------------------ |
+| create_obligation | author<br>name<br>rules |               | CreateObligationOp |
+| delete_obligation | author<br>name<br>rules |               | DeleteObligationOp |
+|                   |                         |               |                    |
+
+#### Custom Admin Operation Operations
+
+| Name                    | Operands   | Node Operands | Class                   |
+| ----------------------- | ---------- | ------------- | ----------------------- |
+| create_admin_operation  | operation  |               | CreateAdminOperationOp  |
+| delete_admin_operation  | name       |               | DeleteAdminOperationOp  |
+| set_resource_operations | operations |               | SetResourceOperationsOp |
+
+#### Custom Admin Routine Operations
+
+| Name                 | Operands | Node Operands | Class           |
+| -------------------- | -------- | ------------- | --------------- |
+| create_admin_routine | routine  |               | CreateRoutineOp |
+| delete_admin_routine | name     |               | DeleteRoutineOp |
 
 ## Custom Admin Operations
 Custom admin operations can be added to the policy using the `OperationsModification` interface or with PML.
