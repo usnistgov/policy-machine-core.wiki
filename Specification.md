@@ -1,4 +1,4 @@
-See PML [lexer](TODO INSERT PATH TO lexer) and [gramar](path to grammar) for full documentation and details. The below ANTLR4 definitions have been slightly modified for readability.  
+See PML [lexer](TODO INSERT PATH TO lexer) and [grammar](path to grammar) for full documentation and details. The below ANTLR4 definitions have been slightly modified for readability.  
 ## Basics  
   
 The syntax for basic PML statements is loosely based on [Golang]([https://github.com/antlr/grammars-v4/tree/master/golang](https://github.com/antlr/grammars-v4/tree/master/golang "https://github.com/antlr/grammars-v4/tree/master/golang"))  
