@@ -1,23 +1,26 @@
-# [Policy Implementations](https://github.com/PM-Master/policy-machine-core/wiki/Policy-Implementations)
-### [In memory](https://github.com/PM-Master/policy-machine-core/wiki/Policy-Implementations#in-memory)
-### [MySQL](https://github.com/PM-Master/policy-machine-core/wiki/Policy-Implementations#mysql)
+# Introduction
+## Purpose
+## Basic Usage
 
-# PM_ADMIN Policy Class
+# Policy Administration Point (PAP)
+## PM_ADMIN policy
+## Graph
+## Prohibitions
+## Obligations
+## Operations
+## Routines
+
+# Policy Decision Point (PDP)
+
+# Event Processing Point (EPP)
 
 # Serialization
-### PML
-### JSON
-
-# PDP Implementation
-
-# Administrative Events
-### Graph Events
-### Prohibition Events
-### Obligation Events
-### UserDefinedPML Events
-### Other Events
+## JSON
+## PML
+## Custom serialization
 
 # Policy Machine Language (PML)
-### Specification
-### Custom Functions
-### Examples
+## Specification
+## Examples
+
+# Complete Example
