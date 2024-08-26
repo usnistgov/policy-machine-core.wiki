@@ -16,7 +16,7 @@
 ### Custom serialization
 
 ## [Policy Machine Language (PML)](https://github.com/PM-Master/policy-machine-core/wiki/Policy-Machine-Language-(PML))
-## Specification
-## Examples
+### Specification
+### Examples
 
 ## [Complete Example](https://github.com/PM-Master/policy-machine-core/wiki/Complete-Example)
