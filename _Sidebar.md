@@ -1,7 +1,7 @@
 # PAP
-### PM_ADMIN policy
+### [PM-ADMIN policy](https://github.com/PM-Master/policy-machine-core/wiki/PM-ADMIN-policy)
 ### [Admin Operations](https://github.com/PM-Master/policy-machine-core/wiki/Admin-Operations)
-### Custom Policy Store
+### [Custom Policy Store](https://github.com/PM-Master/policy-machine-core/wiki/Custom-Policy-Store)
 
 # PDP
 
