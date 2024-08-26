@@ -1,11 +1,6 @@
 # PAP
 ### PM_ADMIN policy
 ### [Admin Operations](https://github.com/PM-Master/policy-machine-core/wiki/Admin-Operations)
-### Graph
-### Prohibitions
-### Obligations
-### Operations
-### Routines
 ### Custom Policy Store
 
 # PDP
