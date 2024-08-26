@@ -1,7 +1,3 @@
-## [Introduction](https://github.com/PM-Master/policy-machine-core/wiki/Introduction)
-### Purpose
-### Basic Usage
-
 ## [PAP](https://github.com/PM-Master/policy-machine-core/wiki/PAP)
 ### PM_ADMIN policy
 ### Graph
