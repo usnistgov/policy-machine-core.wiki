@@ -1,5 +1,6 @@
 ## [PAP](https://github.com/PM-Master/policy-machine-core/wiki/PAP)
 ### PM_ADMIN policy
+### Admin Operations
 ### Graph
 ### Prohibitions
 ### Obligations
