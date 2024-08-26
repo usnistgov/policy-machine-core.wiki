@@ -1,8 +1,8 @@
-## Introduction
+## [Introduction](https://github.com/PM-Master/policy-machine-core/wiki/Introduction)
 ### Purpose
 ### Basic Usage
 
-## Policy Administration Point (PAP)
+## [PAP](https://github.com/PM-Master/policy-machine-core/wiki/PAP)
 ### PM_ADMIN policy
 ### Graph
 ### Prohibitions
@@ -10,17 +10,17 @@
 ### Operations
 ### Routines
 
-## Policy Decision Point (PDP)
+## [PDP](https://github.com/PM-Master/policy-machine-core/wiki/PDP)
 
-## Event Processing Point (EPP)
+## [EPP](https://github.com/PM-Master/policy-machine-core/wiki/EPP)
 
-## Serialization
+## [Serialization](https://github.com/PM-Master/policy-machine-core/wiki/Serialization)
 ### JSON
-## PML
-## Custom serialization
+### PML
+### Custom serialization
 
-# Policy Machine Language (PML)
+## [Policy Machine Language (PML)](https://github.com/PM-Master/policy-machine-core/wiki/Policy-Machine-Language-(PML))
 ## Specification
 ## Examples
 
-# Complete Example
+## [Complete Example](https://github.com/PM-Master/policy-machine-core/wiki/Complete-Example)
