@@ -1,7 +1,7 @@
 # PAP
 ### [PM-ADMIN policy](https://github.com/PM-Master/policy-machine-core/wiki/PM-ADMIN-policy)
 
-### Admin Operations
+### [Admin Operations](https://github.com/PM-Master/policy-machine-core/wiki/Admin-Operations)
 - [Default Admin Operations](https://github.com/PM-Master/policy-machine-core/wiki/Admin-Operations#Default-Admin-Operations)
 - [Custom Admin Operations](https://github.com/PM-Master/policy-machine-core/wiki/Admin-Operations#Custom-Admin-Operations)
 
