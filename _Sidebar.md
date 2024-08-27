@@ -14,7 +14,7 @@
 ### [Custom operation events](https://github.com/PM-Master/policy-machine-core/wiki/Custom-operation-events)
 
 # Serialization
-### [JSON](https://github.com/PM-Master/policy-machine-core/wiki/JSON
+### [JSON](https://github.com/PM-Master/policy-machine-core/wiki/JSON)
 ### [PML](https://github.com/PM-Master/policy-machine-core/wiki/PML)
 ### [Custom serialization](https://github.com/PM-Master/policy-machine-core/wiki/Custom-serialization)
 
