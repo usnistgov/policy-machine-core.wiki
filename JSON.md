@@ -1,3 +1,9 @@
+## Serialize
+```java
+String json = pap.serialize(new JSONSerializer());
+```
+
+### output
 ```json
 {
     "resourceOperations": [
@@ -150,4 +156,9 @@
         "routine deleteAllProjects(string locProjectOA) {\n    foreach project in getAdjacentAscendants(locProjectOA) {\n        deleteReadme(project + \" README\")\n        deleteProject(project)\n    }\n}"
     ]
 }
+```
+
+## Deserialize
+```java
+pap.deserialize(new UserContext("u1"), json, new JSONDeserializer());
 ```
