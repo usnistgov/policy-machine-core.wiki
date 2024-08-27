@@ -1,6 +1,7 @@
-Operations modify the policy state. For example, creating nodes or assignments. Each operation has a set of operands and a subset of those operands are `node operands`. Node operands
+- Operations modify the policy state. For example, creating nodes or assignments. 
+- Each operation has a set of operands and a subset of those operands are `node operands`. Node operands
 denote which operands of an operation are intended to be nodes in the graph. The operands are the only ones accessible to obligation event patterns.
-Operations also have various methods of determining if a user can perform them in a PDP. Each operation implements a `canExecute` method which throws an `UnauthorizedException` if 
+- Each operation implements a `canExecute` method which throws an `UnauthorizedException` if 
 the given user does not have privileges to execute the operation. 
 
 ## Default Admin Operations
