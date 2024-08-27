@@ -88,3 +88,5 @@ operation test(nodeop string a) {
 pap.executePML(new UserContext("u1"), pml);
 
 ```
+
+In the above examples, the operand `a` is a node operands and will be available for pattern matching in obligations.
