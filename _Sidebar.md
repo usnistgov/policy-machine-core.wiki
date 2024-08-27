@@ -10,6 +10,9 @@
 # PDP
 ### [Executing operations and routines](https://github.com/PM-Master/policy-machine-core/wiki/Executing-operations-and-routines)
 
+# EPP
+### [Custom operation events](https://github.com/PM-Master/policy-machine-core/wiki/Custom-operation-events)
+
 # Serialization
 ### JSON
 ### PML
