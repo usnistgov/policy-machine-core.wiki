@@ -1,14 +1,14 @@
 # PAP
 ### [PM-ADMIN policy](https://github.com/PM-Master/policy-machine-core/wiki/PM-ADMIN-policy)
 
-### [Admin Operations](https://github.com/PM-Master/policy-machine-core/wiki/Admin-Operations)
+### Admin Operations
 - [Default Admin Operations](https://github.com/PM-Master/policy-machine-core/wiki/Admin-Operations#Default-Admin-Operations)
 - [Custom Admin Operations](https://github.com/PM-Master/policy-machine-core/wiki/Admin-Operations#Custom-Admin-Operations)
 
 ### [Custom PAP](https://github.com/PM-Master/policy-machine-core/wiki/Custom-PAP)
 
 # PDP
-### Executing operations and routines
+### [Executing operations and routines](https://github.com/PM-Master/policy-machine-core/wiki/Executing-operations-and-routines)
 
 # Serialization
 ### JSON
