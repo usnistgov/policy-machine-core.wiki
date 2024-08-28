@@ -6,7 +6,12 @@ The JSON schema can be referenced from this repository at [https://raw.githubuse
 String json = pap.serialize(new JSONSerializer());
 ```
 
-### output
+## Deserialize
+```java
+pap.deserialize(new UserContext("u1"), json, new JSONDeserializer());
+```
+
+## Example
 ```json
 {
   "$schema": "https://raw.githubusercontent.com/usnistgov/policy-machine-core/master/src/main/resources/json/pm.schema.json",
@@ -196,9 +201,4 @@ String json = pap.serialize(new JSONSerializer());
     "routine deleteAllProjects(string locProjectOA) {\n    foreach project in getAdjacentAscendants(locProjectOA) {\n        deleteReadme(project + \" README\")\n        deleteProject(project)\n    }\n}"
   ]
 }
-```
-
-## Deserialize
-```java
-pap.deserialize(new UserContext("u1"), json, new JSONDeserializer());
 ```
