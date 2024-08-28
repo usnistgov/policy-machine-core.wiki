@@ -9,7 +9,7 @@ String json = pap.serialize(new JSONSerializer());
 ### output
 ```json
 {
-  "$schema": "https://www.github.com/usnistgov/policy-machine-core/tree/master/src/main/resources/pm.schema.json",
+  "$schema": "https://raw.githubusercontent.com/usnistgov/policy-machine-core/master/src/main/resources/json/pm.schema.json",
   "resourceOperations": [
     "read",
     "delete_readme",
