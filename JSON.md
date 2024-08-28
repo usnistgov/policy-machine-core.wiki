@@ -1,5 +1,5 @@
 ## JSON Schema
-The JSON schema can be referenced from this repository at [https://github.com/usnistgov/policy-machine-core/blob/master/src/main/resources/json/pm.schema.json](https://github.com/usnistgov/policy-machine-core/blob/master/src/main/resources/json/pm.schema.json).
+The JSON schema can be referenced from this repository at [https://raw.githubusercontent.com/usnistgov/policy-machine-core/master/src/main/resources/json/pm.schema.json](https://raw.githubusercontent.com/usnistgov/policy-machine-core/master/src/main/resources/json/pm.schema.json).
 
 ## Serialize
 ```java
