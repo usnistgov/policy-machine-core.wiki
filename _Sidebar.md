@@ -1,4 +1,7 @@
 # PAP
+
+### [PolicyModification and PolicyQuery](https://github.com/PM-Master/policy-machine-core/wiki/PolicyModification-and-PolicyQuery)
+
 ### [PM-ADMIN policy](https://github.com/PM-Master/policy-machine-core/wiki/PM-ADMIN-policy)
 
 ### [Admin Operations](https://github.com/PM-Master/policy-machine-core/wiki/Admin-Operations)
