@@ -21,5 +21,3 @@
 # Policy Machine Language (PML)
 ### [Specification](https://github.com/PM-Master/policy-machine-core/wiki/Specification)
 ### [Example](https://github.com/PM-Master/policy-machine-core/wiki/Example)
-
-# [Complete Example](https://github.com/PM-Master/policy-machine-core/wiki/Complete-Example)
