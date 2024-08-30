@@ -1,7 +1,7 @@
 ## Resource operation
 ```java
 ResourceAdjudicationResponse resp = pdp.adjudicateResourceOperation(new UserContext("u1"), "o1", "read");
-``
+```
 
 ## Admin Operation
 ```java
