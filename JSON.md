@@ -14,7 +14,6 @@ pap.deserialize(new UserContext("u1"), json, new JSONDeserializer());
 ## Example
 ```json
 {
-  "$schema": "https://raw.githubusercontent.com/usnistgov/policy-machine-core/master/src/main/resources/json/pm.schema.json",
   "resourceOperations": [
     "read",
     "delete_readme",
