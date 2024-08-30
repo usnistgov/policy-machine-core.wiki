@@ -12,6 +12,7 @@
 
 # PDP
 ### [Executing operations and routines](https://github.com/PM-Master/policy-machine-core/wiki/Executing-operations-and-routines)
+### [Explain on PDP methods](https://github.com/PM-Master/policy-machine-core/wiki/Explain-on-PDP-methods)
 
 # EPP
 ### [Custom operation events](https://github.com/PM-Master/policy-machine-core/wiki/Custom-operation-events)
