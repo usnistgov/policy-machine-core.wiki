@@ -15,6 +15,7 @@
 ### [Explain on PDP methods](https://github.com/PM-Master/policy-machine-core/wiki/Explain-on-PDP-methods)
 
 # EPP
+### [Handle Events](https://github.com/PM-Master/policy-machine-core/wiki/Handle-Events)
 ### [Custom operation events](https://github.com/PM-Master/policy-machine-core/wiki/Custom-operation-events)
 
 # Serialization
