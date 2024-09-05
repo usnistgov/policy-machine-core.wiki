@@ -14,7 +14,7 @@ Explain explain = response.getExplain();
 - If explain is not enabled, `response.getExplain()` will return null.
 
 Here is an annotated example of the output of `getExplain()` in JSON format:
-```json
+```
 {
   "privileges": [ <- The privileges the user has on the object
     "read"
