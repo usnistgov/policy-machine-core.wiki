@@ -1,1 +1,1 @@
-See [pml.md](./docs/pml.md) for the full specification of the Policy Machine Language/
+See [pml.md](https://github.com/usnistgov/policy-machine-core/blob/master/docs/pml.md) for the full specification of the Policy Machine Language/
